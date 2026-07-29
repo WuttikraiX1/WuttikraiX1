@@ -16,7 +16,7 @@
 - 🤖 I'm exploring **Prompt Engineering, Canva AI, and AI-powered development workflows**
 - 🛠 Daily driver stack: **Java, Go, HTML, CSS, JavaScript, MySQL**
 - 🎯 2026 Goal: **Land my first Software Developer position and contribute to impactful projects**
-- 📫 Reach me: **<YOUR_EMAIL>** | [LinkedIn](ใส่ลิงก์) | [X/Twitter](ใส่ลิงก์)
+- 📫 Reach me: **<W0931987743@gmail.com>** | 
 
 ---
 
