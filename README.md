@@ -46,7 +46,7 @@ _Add 2–4 projects max. Each row should fit on one screen._
 ## ✍🏻 Recent Blog / Talks
 - 🎤 Presented **"Connecting Canva AI with ChatGPT for Smarter Content Creation"**
 - 💡 Created educational content about **AI Prompt Engineering**
-- 🚀 Continuously building and sharing software projects on GitHub
+
 
 ---
 
