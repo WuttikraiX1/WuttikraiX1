@@ -40,9 +40,7 @@
 ## 📌 Featured Projects
 | Project | Tech | Highlights | Links |
 |---------|------|-----------|-------|
-| **Porter Reservation System for National Parks** | React · Spring Boot · MySQL | Full-stack reservation platform allowing tourists to book porter services with booking management and wallet system | [Repo](ใส่ลิงก์) |
-| **BriHome Car Care** | React · Spring Boot · MySQL | Car wash booking and service management system with customer and employee management | [Repo](ใส่ลิงก์) |
-| **University Clinic Management System** | Java · MySQL | Management system for university clinics including patient records and service management | [Repo](ใส่ลิงก์) |
+| **Porter Reservation System for National Parks** | React · Spring Boot · MySQL | Full-stack reservation platform allowing tourists to book porter services with booking management and wallet system | In Progress |
 
 _Add 2–4 projects max. Each row should fit on one screen._
 
@@ -66,7 +64,4 @@ _Add 2–4 projects max. Each row should fit on one screen._
 ## 🤝 Let's Connect
 > **"Great software is built through collaboration, curiosity, and continuous learning."**
 
-- 💌 Email: **<YOUR_EMAIL>**
-- 💼 LinkedIn: ใส่ลิงก์
-- 🌐 Portfolio: ใส่ลิงก์ (ถ้ามี)
-- 🐦 X/Twitter: ใส่ลิงก์ (ถ้ามี)
+- 💌 Email: **<W0931987743@gmail.com>**
